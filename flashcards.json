@@ -160,5 +160,59 @@
     "meaning": "latest",
     "strokes": 25,
     "level": "?"
+  },
+    {
+    "kanji": "寛容",
+    "katakana": "カンヨウ",
+    "reading": "かんよう",
+    "romaji": "Kanyo",
+    "meaning": "patience",
+    "strokes": 23,
+    "level": "?"
+  },
+    {
+    "kanji": "慈愛",
+    "katakana": "ジアイ",
+    "reading": "じあい",
+    "romaji": "Jiai",
+    "meaning": "kindness",
+    "strokes": 26,
+    "level": "?"
+  },
+      {
+    "kanji": "善意",
+    "katakana": "ゼンイ",
+    "reading": "ぜんい",
+    "romaji": "Zeni",
+    "meaning": "goodness",
+    "strokes": 25,
+    "level": "?"
+  },
+        {
+    "kanji": "忠実",
+    "katakana": "チュウジツ",
+    "reading": "ちゅうじつ",
+    "romaji": "Chujitsu",
+    "meaning": "faithfulness",
+    "strokes": 16,
+    "level": "?"
+  },
+        {
+    "kanji": "柔和",
+    "katakana": "ニュウワ",
+    "reading": "にゅうわ",
+    "romaji": "Chujitsu",
+    "meaning": "gentleness",
+    "strokes": 16,
+    "level": "?"
+  },
+      {
+    "kanji": "自制",
+    "katakana": "ジセイ",
+    "reading": "じせい",
+    "romaji": "Jisei",
+    "meaning": "self-control",
+    "strokes": 14,
+    "level": "?"
   }
 ]
