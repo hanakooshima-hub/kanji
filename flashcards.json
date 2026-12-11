@@ -214,5 +214,160 @@
     "meaning": "self-control",
     "strokes": 14,
     "level": "?"
+   },
+      {
+    "kanji": "不品行",
+    "katakana": "ふひんこう",
+    "reading": "フヒンコウ",
+    "romaji": "Fuhinko",
+    "meaning": "sexual immorality",
+    "strokes": 19,
+    "level": "?"
+   },
+        {
+    "kanji": "汚れ",
+    "katakana": "けがれ",
+    "reading": "ケガレ",
+    "romaji": "Kegare",
+    "meaning": "debauchery",
+    "strokes": 8,
+    "level": "?"
+   },
+
+[
+  {
+    "kanji": "好色",
+    "katakana": "コウショク",
+    "reading": "こうしょく",
+    "romaji": "koushoku",
+    "meaning": "sexual immorality",
+    "strokes": null,
+    "level": "?"
+  },
+  {
+    "kanji": "汚れ",
+    "katakana": "ケガレ",
+    "reading": "けがれ",
+    "romaji": "kegare",
+    "meaning": "impurity",
+    "strokes": 8,
+    "level": "?"
+  },
+  {
+    "kanji": "好色",
+    "katakana": "デバウチュリー",
+    "reading": "でばうちゅりー",
+    "romaji": "debauchery",
+    "meaning": "debauchery",
+    "strokes": null,
+    "level": "?"
+  },
+  {
+    "kanji": "偶像礼拝",
+    "katakana": "グウゾウレイハイ",
+    "reading": "ぐうぞうれいはい",
+    "romaji": "guuzou reihai",
+    "meaning": "idolatry",
+    "strokes": null,
+    "level": "?"
+  },
+  {
+    "kanji": "まじない",
+    "katakana": "マジナイ",
+    "reading": "まじない",
+    "romaji": "majinai",
+    "meaning": "witchcraft",
+    "strokes": null,
+    "level": "?"
+  },
+  {
+    "kanji": "敵意",
+    "katakana": "テキイ",
+    "reading": "てきい",
+    "romaji": "tekii",
+    "meaning": "hatred",
+    "strokes": null,
+    "level": "?"
+  },
+  {
+    "kanji": "争い",
+    "katakana": "アラソイ",
+    "reading": "あらそい",
+    "romaji": "arasoi",
+    "meaning": "discord",
+    "strokes": null,
+    "level": "?"
+  },
+  {
+    "kanji": "そねみ",
+    "katakana": "ソネミ",
+    "reading": "そねみ",
+    "romaji": "sonemi",
+    "meaning": "jealousy",
+    "strokes": null,
+    "level": "?"
+  },
+  {
+    "kanji": "怒り",
+    "katakana": "イカリ",
+    "reading": "いかり",
+    "romaji": "ikari",
+    "meaning": "fits of rage",
+    "strokes": null,
+    "level": "?"
+  },
+  {
+    "kanji": "党派心",
+    "katakana": "トウハシン",
+    "reading": "とうはしん",
+    "romaji": "touhashin",
+    "meaning": "selfish ambition",
+    "strokes": null,
+    "level": "?"
+  },
+  {
+    "kanji": "分裂",
+    "katakana": "ブンレツ",
+    "reading": "ぶんれつ",
+    "romaji": "bunretsu",
+    "meaning": "dissensions",
+    "strokes": null,
+    "level": "?"
+  },
+  {
+    "kanji": "分派",
+    "katakana": "ブンパ",
+    "reading": "ぶんぱ",
+    "romaji": "bunpa",
+    "meaning": "factions",
+    "strokes": null,
+    "level": "?"
+  },
+  {
+    "kanji": "ねたみ",
+    "katakana": "ネタミ",
+    "reading": "ねたみ",
+    "romaji": "netami",
+    "meaning": "envy",
+    "strokes": null,
+    "level": "?"
+  },
+  {
+    "kanji": "泥酔",
+    "katakana": "デイスイ",
+    "reading": "でいすい",
+    "romaji": "deisui",
+    "meaning": "drunkenness",
+    "strokes": null,
+    "level": "?"
+  },
+  {
+    "kanji": "宴楽",
+    "katakana": "エンラク",
+    "reading": "えんらく",
+    "romaji": "enraku",
+    "meaning": "orgies",
+    "strokes": null,
+    "level": "?"
   }
 ]
