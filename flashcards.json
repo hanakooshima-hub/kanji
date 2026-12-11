@@ -224,7 +224,7 @@
     "strokes": 19,
     "level": "?"
    },
-        {
+   {
     "kanji": "汚れ",
     "katakana": "けがれ",
     "reading": "ケガレ",
@@ -233,8 +233,6 @@
     "strokes": 8,
     "level": "?"
    },
-
-[
   {
     "kanji": "好色",
     "katakana": "コウショク",
@@ -272,7 +270,7 @@
     "level": "?"
   },
   {
-    "kanji": "まじない",
+    "kanji": "呪い",
     "katakana": "マジナイ",
     "reading": "まじない",
     "romaji": "majinai",
@@ -299,7 +297,7 @@
     "level": "?"
   },
   {
-    "kanji": "そねみ",
+    "kanji": "嫉み",
     "katakana": "ソネミ",
     "reading": "そねみ",
     "romaji": "sonemi",
@@ -344,7 +342,7 @@
     "level": "?"
   },
   {
-    "kanji": "ねたみ",
+    "kanji": "妬み",
     "katakana": "ネタミ",
     "reading": "ねたみ",
     "romaji": "netami",
