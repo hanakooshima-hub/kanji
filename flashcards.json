@@ -8,8 +8,6 @@
     "meaning": "Love",
     "strokes": 13,
     "level": "N/A",
-    "category": "fruitOfTheSpirit",
-    "scripture": "Galatians 5:22-23"
   },
   {
     "kanji": "喜び",
@@ -19,41 +17,33 @@
     "meaning": "Joy",
     "strokes": 12,
     "level": "N/A",
-    "category": "fruitOfTheSpirit",
-    "scripture": "Galatians 5:22-23"
   },
   {
-    "kanji": "平和",
-    "katakana": "ヘイワ",
-    "reading": "へいわ",
-    "romaji": "heiwa",
+    "kanji": "平安",
+    "katakana": "ヘイアン",
+    "reading": "へいあん",
+    "romaji": "heian",
     "meaning": "Peace",
     "strokes": 13,
     "level": "N/A",
-    "category": "fruitOfTheSpirit",
-    "scripture": "Galatians 5:22-23"
   },
   {
     "kanji": "寛容",
     "katakana": "カンヨウ",
     "reading": "かんよう",
     "romaji": "kanyō",
-    "meaning": "Forbearance / Patience",
-    "strokes": 23,
-    "level": "N/A",
-    "category": "fruitOfTheSpirit",
-    "scripture": "Galatians 5:22-23"
-  },
-  {
-    "kanji": "慈愛",
-    "katakana": "ジアイ",
-    "reading": "じあい",
-    "romaji": "jiai",
-    "meaning": "Kindness",
+    "meaning": "Patience / Forbearance",
     "strokes": 26,
     "level": "N/A",
-    "category": "fruitOfTheSpirit",
-    "scripture": "Galatians 5:22-23"
+  },
+  {
+    "kanji": "親切",
+    "katakana": "シンセツ",
+    "reading": "しんせつ",
+    "romaji": "shinsetsu",
+    "meaning": "Kindness",
+    "strokes": 16,
+    "level": "N/A",
   },
   {
     "kanji": "善意",
@@ -63,19 +53,15 @@
     "meaning": "Goodness",
     "strokes": 25,
     "level": "N/A",
-    "category": "fruitOfTheSpirit",
-    "scripture": "Galatians 5:22-23"
   },
   {
-    "kanji": "忠実",
-    "katakana": "チュウジツ",
-    "reading": "ちゅうじつ",
-    "romaji": "chūjitsu",
+    "kanji": "誠実",
+    "katakana": "セイジツ",
+    "reading": "せいじつ",
+    "romaji": "seijitsu",
     "meaning": "Faithfulness",
-    "strokes": 16,
+    "strokes": 26,
     "level": "N/A",
-    "category": "fruitOfTheSpirit",
-    "scripture": "Galatians 5:22-23"
   },
   {
     "kanji": "柔和",
@@ -83,10 +69,8 @@
     "reading": "にゅうわ",
     "romaji": "nyūwa",
     "meaning": "Gentleness",
-    "strokes": 17,
+    "strokes": 19,
     "level": "N/A",
-    "category": "fruitOfTheSpirit",
-    "scripture": "Galatians 5:22-23"
   },
   {
     "kanji": "自制",
@@ -94,9 +78,7 @@
     "reading": "じせい",
     "romaji": "jisei",
     "meaning": "Self-control",
-    "strokes": 14,
+    "strokes": 13,
     "level": "N/A",
-    "category": "fruitOfTheSpirit",
-    "scripture": "Galatians 5:22-23"
   }
 ]
